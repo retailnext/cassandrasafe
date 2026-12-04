@@ -1,6 +1,6 @@
 ---
 # renovate: datasource=docker depName=cgr.dev/chainguard/static
-defaultBaseImage: cgr.dev/chainguard/static:latest@sha256:324c96273762d9500fd72d973f7d05f0dd15be0668935b3ba02221658041dc9a
+defaultBaseImage: cgr.dev/chainguard/static:latest@sha256:218b3cb8fca3cd3a092905bf31228eaa4f1f9e5c3034ebfb3939e2661b2fec44
 defaultPlatforms:
   - linux/amd64
   - linux/arm64
