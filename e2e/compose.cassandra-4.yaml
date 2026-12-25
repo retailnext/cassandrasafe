@@ -4,7 +4,7 @@
 name: cassandrasafe-e2e
 services:
   node1:
-    image: cassandra:4.1.12@sha256:d395ac5ce37d85f0e4e64387c162c78609e1fae957acd9a97ca77df85ffd9226
+    image: cassandra:4.1.12@sha256:14f47a2ca3accdf9732342c5da22b53ca083830fcb56b6f5a5ceaec49453b789
     container_name: cassandrasafe-e2e-node1
     environment:
       CASSANDRA_CLUSTER_NAME: cassandrasafe-e2e
@@ -19,7 +19,7 @@ services:
       retries: 30
       start_period: 90s
   node2:
-    image: cassandra:4.1.12@sha256:d395ac5ce37d85f0e4e64387c162c78609e1fae957acd9a97ca77df85ffd9226
+    image: cassandra:4.1.12@sha256:14f47a2ca3accdf9732342c5da22b53ca083830fcb56b6f5a5ceaec49453b789
     container_name: cassandrasafe-e2e-node2
     environment:
       CASSANDRA_CLUSTER_NAME: cassandrasafe-e2e
